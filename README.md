@@ -53,3 +53,30 @@ The application reads the previous 100 daily trading records to calculate and pl
 ├── index.html     # Semantic user interface setup and external CDN integrations
 ├── style.css      # Core component layout styles and responsive styling configurations
 └── script.js      # Core logic handling API configurations, parsing formulas, and rendering engines
+
+## Getting Started
+Since this is a client-side architecture relying purely on native browser runtimes, you do not need to install complex local servers or databases.
+
+1. Clone the Workspace
+Bash
+git clone [https://github.com/YOUR_USERNAME/IntelliTrade.git](https://github.com/YOUR_USERNAME/IntelliTrade.git)
+cd IntelliTrade
+2. Run the Application
+Simply double-click the index.html file to run it inside any modern web browser, or launch it through a simple local server extension like VS Code's Live Server.
+
+3. Usage Instructions
+Start typing a stock ticket symbol (e.g., AAPL, TSLA, GOOGL) inside the search panel.
+
+Click on the correct company match from the drop-down auto-complete recommendations.
+
+The dashboard will automatically update with calculated charts and data streams.
+
+Scroll your mouse wheel directly over the chart area to zoom in, click and drag to pan through timelines, and use the Reset Zoom button to return to the original view.
+
+⚠️ API Configuration Note
+The application currently runs on a built-in Twelve Data API Key. If you experience rate limit warnings or plan to scale production deployments, consider signing up for a personal key at Twelve Data and update the constant variable at the top of your script.js file:
+
+JavaScript
+const API_KEY = 'YOUR_PERSONAL_API_KEY'; // Replace with your key
+🤝 License & Contributions
+Contributions are welcome. Feel free to open an issue tracker or submit a code pull request to suggest extensions like additional technical indicators or dark mode layout styles.
