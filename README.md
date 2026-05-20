@@ -53,7 +53,7 @@ The application reads the previous 100 daily trading records to calculate and pl
 ├── index.html     # Semantic user interface setup and external CDN integrations
 ├── style.css      # Core component layout styles and responsive styling configurations
 └── script.js      # Core logic handling API configurations, parsing formulas, and rendering engines
-
+```
 ## Getting Started
 Since this is a client-side architecture relying purely on native browser runtimes, you do not need to install complex local servers or databases.
 
@@ -78,5 +78,3 @@ The application currently runs on a built-in Twelve Data API Key. If you experie
 
 JavaScript
 const API_KEY = 'YOUR_PERSONAL_API_KEY'; // Replace with your key
-🤝 License & Contributions
-Contributions are welcome. Feel free to open an issue tracker or submit a code pull request to suggest extensions like additional technical indicators or dark mode layout styles.
